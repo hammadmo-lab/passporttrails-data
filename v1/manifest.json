@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "min_schema": 1,
   "files": {
-    "destinations": "2026-12-13/destinations.json",
-    "visa_rules": "2026-12-13/visa_rules.json"
+    "destinations": "2026-12-14/destinations.json",
+    "visa_rules": "2026-12-14/visa_rules.json"
   }
 }
